@@ -1,0 +1,17 @@
+iFonts Gizlilik Politikası
+--------------------------------
+iFonts, kullanıcıların kendi el yazılarıyla harf, rakam ve özel karakterler çizmelerine, klavyelerini kişiselleştirmelerine ve el yazılarını paylaşmalarına yardımcı olmak amacıyla geliştirilmiştir.
+
+Uygulama üyelik gerektirmez. Çizimler, benzerlik puanları ve ilerleme bilgileri kullanıcının cihazında saklanır. Ana uygulama ve iFonts klavyesi çizimlere aynı cihazdaki ortak klasörden erişir.
+
+iFonts klavyesi internete bağlanmaz, tuş vuruşlarını kaydetmez ve reklam göstermez. Yazılan karakterler, kullanıcının yazı yazdığı uygulamaya iletilir. Çizimler ve mesaj içerikleri geliştiriciye veya reklam sağlayıcılarına gönderilmez.
+
+Metin yazmak için Tam Erişim gerekmez. Bu izin yalnızca klavyeden görsel kopyalamak için kullanılır. Paylaşılan görseller ve yazı tipi dosyaları, kullanıcının seçtiği uygulamanın gizlilik koşullarına tabidir.
+
+Ana uygulamada Google AdMob reklamları gösterilebilir. Google, ayarlara ve kullanıcı izinlerine bağlı olarak IP adresi, yaklaşık konum, cihaz tanımlayıcıları, reklam ve uygulama etkileşimleri ile tanılama verilerini reklam sunumu, ölçüm, analiz ve güvenlik amacıyla işleyebilir. Sunulduğunda reklam tercihleri Klavyem → Gizlilik → Reklam gizlilik seçenekleri bölümünden değiştirilebilir.
+
+Kullanıcılar, Klavyem → Gizlilik → Tüm çizimleri sil → Tümünü sil adımlarını izleyerek çizimlerini ve puanlarını silebilir. Daha önce paylaşılan dosyalar ve cihaz yedekleri ayrıca yönetilir.
+
+Google Gizlilik Politikası: https://policies.google.com/privacy?hl=tr
+
+Bu gizlilik politikası hakkında sorularınız için: bayramsedat@gmail.com
